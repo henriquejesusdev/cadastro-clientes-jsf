@@ -17,8 +17,10 @@ import static org.mockito.Mockito.*;
 @ExtendWith(MockitoExtension.class)
 class ClienteServiceTest {
 
-    @Mock private ClienteRepository repository;
-    @InjectMocks private ClienteService service;
+    @Mock
+    private ClienteRepository repository;
+    @InjectMocks
+    private ClienteService service;
     private Cliente cliente;
 
     @BeforeEach

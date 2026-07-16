@@ -16,8 +16,11 @@ import static org.mockito.Mockito.*;
 @ExtendWith(MockitoExtension.class)
 class ClienteControllerTest {
 
-    @Mock private ClienteService service;
-    @Spy @InjectMocks private ClienteController controller;
+    @Mock
+    private ClienteService service;
+    @Spy
+    @InjectMocks
+    private ClienteController controller;
 
     @Test
     void deveInicializarFormularioELista() {
